@@ -18,7 +18,7 @@
 ### Displaying the list of specializations
 [[https://github.com/sindhumudireddy16/Fall-2017---Hackathon/blob/master/Documentation/Specilaits.png]]
 ### List of Doctors for the selected specialization
-[[https://github.com/sindhumudireddy16/Fall-2017---Hackathon/blob/master/Documentation/Specilaits.png]]
+[[https://github.com/sindhumudireddy16/Fall-2017---Hackathon/blob/master/Documentation/doctore.png]]
 ### Patients can chat with the doctor
 [[https://github.com/sindhumudireddy16/Fall-2017---Hackathon/blob/master/Documentation/Chatscreen.png]]
 ### Patients can even call to a doctor
